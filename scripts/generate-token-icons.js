@@ -53,6 +53,13 @@ const CUSTOM_TOKENS = [
   { chainId: 1, address: '0x88800092fF476844f74dC2FC427974BBee2794Ae', symbol: 'WALLET' },
   { chainId: 8453, address: '0x0bbbead62f7647ae8323d2cb243a0db74b7c2b80', symbol: 'WALLET' },
   { chainId: 1, address: '0xE575cC6EC0B5d176127ac61aD2D3d9d19d1aa4a0', symbol: 'stkWALLET' },
+  // Monerium's EURe, a Gas Tank fee token. Its old address on Gnosis is the fee token there.
+  { chainId: 1, address: '0x39b8B6385416f4cA36a20319F70D28621895279D', symbol: 'EURe' },
+  { chainId: 137, address: '0xE0aEa583266584DafBB3f9C3211d5588c73fEa8d', symbol: 'EURe' },
+  { chainId: 100, address: '0x420CA0f9B9b604cE0fd9C18EF134C705e5Fa3430', symbol: 'EURe' },
+  { chainId: 100, address: '0xcB444e90D8198415266c6a2724b7900fb12FC56E', symbol: 'EURe' },
+  { chainId: 42161, address: '0x0c06cCF38114ddfc35e07427B9424adcca9F44F8', symbol: 'EURe' },
+  { chainId: 59144, address: '0x3ff47c5Bf409C86533FE1f4907524d304062428D', symbol: 'EURe' },
   {
     chainId: 4114,
     address: NATIVE_TOKEN_ADDRESS,

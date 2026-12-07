@@ -11,7 +11,7 @@ The package holds only data, no code:
 
 - `assets/tokenIcons/<chainId>/<lowercaseAddress>.webp`: the native coin of every network in the
   relayer config, every token from the [Uniswap Labs Default token list](https://tokens.uniswap.org)
-  on the app's predefined networks, and a few custom tokens (WALLET, stkWALLET, Citrea's WcBTC).
+  on the app's predefined networks, and a few custom tokens (WALLET, stkWALLET, EURe, Citrea's WcBTC).
 - `assets/networkIcons/<chainId>.webp`: every network in the relayer config.
 - `index/tokenIconKeys.json`: which token icons exist, as `"<chainId>:<lowercaseAddress>"`.
 - `index/networkIconChainIds.json`: which network icons exist, as chain id strings.
